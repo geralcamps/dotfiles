@@ -115,3 +115,27 @@ source $ZSH/oh-my-zsh.sh
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+# --- Herramientas de terminal ---------------------------------------------
+
+# eza en lugar de ls (iconos y estado de git)
+alias ls='eza --icons=auto --group-directories-first'
+alias ll='eza -l --icons=auto --group-directories-first --git'
+alias la='eza -la --icons=auto --group-directories-first --git'
+alias lt='eza --tree --level=2 --icons=auto'
+
+# bat en lugar de cat (sin paginador, para que se comporte como cat)
+alias cat='bat --paging=never'
+export BAT_THEME="Catppuccin Mocha"
+
+# fzf: ctrl+r historial, ctrl+t archivos, alt+c carpetas; usa fd para listar
+export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'
+export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
+export FZF_ALT_C_COMMAND='fd --type d --hidden --exclude .git'
+export FZF_CTRL_T_OPTS="--preview 'bat --color=always --style=numbers --line-range=:200 {}'"
+export FZF_ALT_C_OPTS="--preview 'eza --tree --level=2 --color=always {}'"
+source <(fzf --zsh)
+
+# zoxide: z <parte del nombre> salta a la carpeta, zi para elegir con fzf.
+# Debe ir al final del archivo.
+eval "$(zoxide init zsh)"
