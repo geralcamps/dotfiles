@@ -11,6 +11,10 @@ Rex · zsh · Oh My Zsh · Powerlevel10k · Catppuccin Mocha
 ![Homebrew](https://img.shields.io/badge/Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black)
 ![Catppuccin](https://img.shields.io/badge/tema-Catppuccin%20Mocha-cba6f7?style=flat-square)
 
+<br>
+
+<img src="assets/terminal.png" alt="Mi terminal: prompt Powerlevel10k, eza y bat con el tema Catppuccin Mocha" width="800">
+
 </div>
 
 ---
@@ -99,4 +103,4 @@ Para que los iconos se vean bien, usa una fuente [Nerd Font](https://www.nerdfon
 
 ## 🔒 Qué no se sube
 
-El `.gitignore` funciona como lista blanca: todo se ignora salvo `rex/` y `zsh/`. Así nunca se suben por accidente sesiones, tokens (`gh/`) ni el historial de comandos.
+El `.gitignore` funciona como lista blanca: todo se ignora salvo `rex/`, `zsh/` y `assets/` (la captura de este README). Así nunca se suben por accidente sesiones, tokens (`gh/`) ni el historial de comandos.
