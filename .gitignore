@@ -1,0 +1,12 @@
+# Todo se ignora salvo lo que se lista abajo (lista blanca).
+/*
+!/.gitignore
+!/README.md
+!/.gitmodules
+!/rex/
+!/nvim/
+!/alacritty/
+
+# Copias de seguridad y basura
+*.bak
+.DS_Store
