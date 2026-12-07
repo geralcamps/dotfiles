@@ -2,10 +2,7 @@
 /*
 !/.gitignore
 !/README.md
-!/.gitmodules
 !/rex/
-!/nvim/
-!/alacritty/
 
 # Copias de seguridad y basura
 *.bak
