@@ -20,7 +20,13 @@ Los archivos de `zsh/` viven aquí y en la carpeta personal hay enlaces que apun
 
    Si `~/.config` ya existe, clona en otra carpeta y copia lo que necesites.
 
-2. Instalar Oh My Zsh, el tema y los plugins:
+2. Instalar las herramientas de terminal:
+
+   ```sh
+   brew install git gh zoxide fzf ripgrep fd eza bat
+   ```
+
+3. Instalar Oh My Zsh, el tema y los plugins:
 
    ```sh
    sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended --keep-zshrc
@@ -30,10 +36,10 @@ Los archivos de `zsh/` viven aquí y en la carpeta personal hay enlaces que apun
    git clone https://github.com/zsh-users/zsh-syntax-highlighting "$C/plugins/zsh-syntax-highlighting"
    ```
 
-3. Crear los enlaces (mueve antes cualquier archivo que ya exista):
+4. Crear los enlaces (mueve antes cualquier archivo que ya exista):
 
    ```sh
    for f in zshrc zprofile p10k.zsh; do ln -sf ~/.config/zsh/$f ~/.$f; done
    ```
 
-4. Abrir una terminal nueva.
+5. Abrir una terminal nueva.
