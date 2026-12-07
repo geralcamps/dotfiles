@@ -3,6 +3,7 @@
 !/.gitignore
 !/README.md
 !/rex/
+!/zsh/
 
 # Copias de seguridad y basura
 *.bak
